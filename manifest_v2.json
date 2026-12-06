@@ -27,24 +27,48 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.9.0",
-      "file_name": "downloads/腕上生花-表盘版-r20.bin",
-      "versionCode": 2304
+      "version": "1.0.0",
+      "file_name": "downloads/腕上生花-1.0.0.bin",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "优化橡皮擦使用时的显示稳定性。"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "0.9.0",
-      "file_name": "downloads/腕上生花-表盘版-r20.bin",
-      "versionCode": 2304
+      "version": "1.0.0",
+      "file_name": "downloads/腕上生花-1.0.0.bin",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "优化橡皮擦使用时的显示稳定性。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "0.9.0",
-      "file_name": "downloads/腕上生花-表盘版-r20.bin",
-      "versionCode": 2304
+      "version": "1.0.0",
+      "file_name": "downloads/腕上生花-1.0.0.bin",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "优化橡皮擦使用时的显示稳定性。"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "0.9.0",
-      "file_name": "downloads/腕上生花-表盘版-r20.bin",
-      "versionCode": 2304
+      "version": "1.0.0",
+      "file_name": "downloads/腕上生花-1.0.0.bin",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "优化橡皮擦使用时的显示稳定性。"
+        }
+      ]
     }
   },
   "ext": {
