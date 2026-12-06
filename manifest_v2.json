@@ -1,0 +1,53 @@
+{
+  "item": {
+    "id": "979870273367",
+    "restype": "watchface",
+    "name": "腕上生花",
+    "description": "让时间也带上你的笔迹。\n\n**使用前请读｜仅供娱乐。笔画过多或过密时，受手环性能影响，可能出现卡顿或保存变慢。画完一段可以停一下，让笔迹处理完成。**\n\n## 数字自定义\n连续轻点时间四下，按提示写下 0 到 9，逐个保存。写歪了可以点重写，取消录入会保留原来的设置。完成后，亮屏用你的笔迹显示时间，息屏使用内置字迹。\n\n## 画板和画具\n双击时间进入画板。点上方圆钮打开画具，可选颜色、调节线宽、使用橡皮和清空画布。长按顶部圆钮可切换重力绘画，用手环的倾斜带动画笔。绘图区双击撤销，三击恢复。\n\n## 墨量、保存与退出\n连续绘画到墨量不足时，松手等笔迹处理和墨量补充。要退出画板，点圆钮打开画具，点中间的退出图标，再确认。返回读时页可看到这次的画作。\n\n## English\nWrist in Bloom is a watch face for casual doodling. Dense drawings may slow the band or take longer to save. Tap the time four times to record your digits from 0 to 9 for the active display. The always-on display uses its built-in digits. Double-tap the time to open the canvas. Open the circular tools button to change colors or brush size and use the eraser. Hold the circular button to toggle tilt drawing. Double-tap the canvas to undo and triple-tap to redo. Open the tools, tap the exit icon and confirm to return to the time display.",
+    "preview": [
+      "media/1-把字迹写进时间.jpg",
+      "media/2-在表盘上画画.jpg",
+      "media/3-记录你的数字.jpg"
+    ],
+    "icon": "media/腕上生花-Box图标.webp",
+    "cover": "media/腕上生花-双主屏与数字小窗-3比2头图.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "小红书｜玩法演示",
+      "url": "https://www.xiaohongshu.com/explore/6b129a4a000000001203f121?xsec_token=ABj6909uCR5nArWMFQ1tlXWayfs4iji8Afb0izaOO8OUQ=&xsec_source=pc_user",
+      "icon": "video-camera"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.9.0",
+      "file_name": "downloads/腕上生花-表盘版-r20.bin",
+      "versionCode": 2304
+    },
+    "xmb10nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/腕上生花-表盘版-r20.bin",
+      "versionCode": 2304
+    },
+    "xmb11": {
+      "version": "0.9.0",
+      "file_name": "downloads/腕上生花-表盘版-r20.bin",
+      "versionCode": 2304
+    },
+    "xmb11nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/腕上生花-表盘版-r20.bin",
+      "versionCode": 2304
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
