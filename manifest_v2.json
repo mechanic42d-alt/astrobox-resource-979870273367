@@ -3,14 +3,14 @@
     "id": "979870273367",
     "restype": "watchface",
     "name": "腕上生花",
-    "description": "让时间也带上你的笔迹。\n\n**使用前请读｜仅供娱乐。笔画过多或过密时，受手环性能影响，可能出现卡顿或保存变慢。画完一段可以停一下，让笔迹处理完成。**\n\n## 数字自定义\n连续轻点时间四下，按提示写下 0 到 9，逐个保存。写歪了可以点重写，取消录入会保留原来的设置。完成后，亮屏用你的笔迹显示时间，息屏使用内置字迹。\n\n## 画板和画具\n双击时间进入画板。点上方圆钮打开画具，可选颜色、调节线宽、使用橡皮和清空画布。长按顶部圆钮可切换重力绘画，用手环的倾斜带动画笔。绘图区双击撤销，三击恢复。\n\n## 墨量、保存与退出\n连续绘画到墨量不足时，松手等笔迹处理和墨量补充。要退出画板，点圆钮打开画具，点中间的退出图标，再确认。返回读时页可看到这次的画作。\n\n## English\nWrist in Bloom is a watch face for casual doodling. Dense drawings may slow the band or take longer to save. Tap the time four times to record your digits from 0 to 9 for the active display. The always-on display uses its built-in digits. Double-tap the time to open the canvas. Open the circular tools button to change colors or brush size and use the eraser. Hold the circular button to toggle tilt drawing. Double-tap the canvas to undo and triple-tap to redo. Open the tools, tap the exit icon and confirm to return to the time display.",
+    "description": "让时间也带上你的笔迹。\n\n**使用前请读｜仅供娱乐。笔画过多或过密时，受手环性能影响，可能出现卡顿或保存变慢。画完一段可以停一下，让笔迹处理完成。**\n\n## 1.0.2 更新\n退出画板后，时间页会保留你选的背景色。背景较深时，时间自动切换为浅色。Pro 版修正了提示区误触，写字框圆角外的触碰也不会落笔。\n\n## Pro 版宽屏适配\nPro 版针对小米手环 9 Pro 和 10 Pro 重新排布画板、两级画具和首次引导。手写区加宽，「取消」「重写」「保存」按钮也更大。点画具里的「⋯」可以打开更多颜色和设置。\n\n## 数字自定义\n连续轻点时间四下，按提示写下 0 到 9，逐个保存。写歪了可以点重写，取消录入会保留原来的设置。完成后，亮屏用你的笔迹显示时间，息屏使用内置字迹。\n\n## 画板和画具\n双击时间进入画板。点上方圆钮打开画具，可选颜色、调节线宽、使用橡皮和清空画布。长按顶部圆钮可切换重力绘画，用手环的倾斜带动画笔。绘图区双击撤销，三击恢复。\n\n## 墨量、保存与退出\n连续绘画到墨量不足时，松手等笔迹处理和墨量补充。要退出画板，点圆钮打开画具，点中间的退出图标，再确认。返回读时页可看到这次的画作。\n\n## English\n\n**What’s new in 1.0.2**\nYour chosen background now stays in place when you return from the canvas. The time automatically switches to a light color on dark backgrounds. On Pro models, the hint no longer receives accidental taps, and touches outside the rounded writing box no longer leave marks.\nWrist in Bloom is a watch face for casual doodling. Dense drawings may slow the band or take longer to save. Tap the time four times to record your digits from 0 to 9 for the active display. The always-on display uses its built-in digits. Double-tap the time to open the canvas. Open the circular tools button to change colors or brush size and use the eraser. Hold the circular button to toggle tilt drawing. Double-tap the canvas to undo and triple-tap to redo. Open the tools, tap the exit icon and confirm to return to the time display.\n\nThe Pro layout supports Xiaomi Smart Band 9 Pro and 10 Pro. It uses the wider screen for the drawing canvas, both tool menus and the in-app guide. The digit-writing area is wider, with larger Cancel, Rewrite and Save buttons.",
     "preview": [
       "media/1-把字迹写进时间.jpg",
       "media/2-在表盘上画画.jpg",
       "media/3-记录你的数字.jpg"
     ],
     "icon": "media/腕上生花-Box图标.webp",
-    "cover": "media/腕上生花-双主屏与数字小窗-3比2头图.jpg",
+    "cover": "media/腕上生花-表盘款-双机对齐头图.jpg",
     "author": [
       {
         "name": "914173667",
@@ -27,10 +27,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/腕上生花-1.0.0.bin",
-      "versionCode": 65536,
+      "version": "1.0.2",
+      "file_name": "downloads/腕上生花-小米手环10-1.0.2.bin",
+      "versionCode": 65538,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "退出画板后保留选定的背景色。\n深色背景下，时间自动切换为浅色。"
+        },
         {
           "version": "1.0.0",
           "content": "优化橡皮擦使用时的显示稳定性。"
@@ -38,10 +42,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/腕上生花-1.0.0.bin",
-      "versionCode": 65536,
+      "version": "1.0.2",
+      "file_name": "downloads/腕上生花-小米手环10-1.0.2.bin",
+      "versionCode": 65538,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "退出画板后保留选定的背景色。\n深色背景下，时间自动切换为浅色。"
+        },
         {
           "version": "1.0.0",
           "content": "优化橡皮擦使用时的显示稳定性。"
@@ -49,10 +57,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/腕上生花-1.0.0.bin",
-      "versionCode": 65536,
+      "version": "1.0.2",
+      "file_name": "downloads/腕上生花-小米手环11-1.0.2.bin",
+      "versionCode": 65538,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "退出画板后保留选定的背景色。\n深色背景下，时间自动切换为浅色。"
+        },
         {
           "version": "1.0.0",
           "content": "优化橡皮擦使用时的显示稳定性。"
@@ -60,13 +72,39 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/腕上生花-1.0.0.bin",
-      "versionCode": 65536,
+      "version": "1.0.2",
+      "file_name": "downloads/腕上生花-小米手环11-1.0.2.bin",
+      "versionCode": 65538,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "退出画板后保留选定的背景色。\n深色背景下，时间自动切换为浅色。"
+        },
         {
           "version": "1.0.0",
           "content": "优化橡皮擦使用时的显示稳定性。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.2",
+      "file_name": "downloads/腕上生花-小米手环9Pro-1.0.2.bin",
+      "versionCode": 65538,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "退出画板后保留选定的背景色。\n深色背景下，时间自动切换为浅色。\n适配 Pro 宽屏画板、画具菜单与引导。\n修复提示误触和手写框圆角外落笔。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "downloads/腕上生花-小米手环10Pro-1.0.2.bin",
+      "versionCode": 65538,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "退出画板后保留选定的背景色。\n深色背景下，时间自动切换为浅色。\n适配 Pro 宽屏画板、画具菜单与引导。\n修复提示误触和手写框圆角外落笔。"
         }
       ]
     }
