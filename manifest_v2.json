@@ -27,10 +27,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.0.3",
-      "file_name": "downloads/腕上生花-小米手环10-1.0.3.bin",
-      "versionCode": 65539,
+      "version": "1.0.5",
+      "file_name": "downloads/腕上生花-小米手环10-1.0.5.mwz",
+      "versionCode": 65541,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
+        },
         {
           "version": "1.0.3",
           "content": "优化笔迹暂存，减少存储占用。\n改进异常时的自动重试与笔迹校验，改善暂存异常后的绘画和橡皮擦体验。"
@@ -46,10 +50,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.3",
-      "file_name": "downloads/腕上生花-小米手环10-1.0.3.bin",
-      "versionCode": 65539,
+      "version": "1.0.5",
+      "file_name": "downloads/腕上生花-小米手环10-1.0.5-xmb10nfc.mwz",
+      "versionCode": 65541,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
+        },
         {
           "version": "1.0.3",
           "content": "优化笔迹暂存，减少存储占用。\n改进异常时的自动重试与笔迹校验，改善暂存异常后的绘画和橡皮擦体验。"
@@ -65,10 +73,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.0.3",
-      "file_name": "downloads/腕上生花-小米手环11-1.0.3.bin",
-      "versionCode": 65539,
+      "version": "1.0.5",
+      "file_name": "downloads/腕上生花-小米手环11-1.0.5.mwz",
+      "versionCode": 65541,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
+        },
         {
           "version": "1.0.3",
           "content": "优化笔迹暂存，减少存储占用。\n改进异常时的自动重试与笔迹校验，改善暂存异常后的绘画和橡皮擦体验。"
@@ -84,10 +96,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.3",
-      "file_name": "downloads/腕上生花-小米手环11-1.0.3.bin",
-      "versionCode": 65539,
+      "version": "1.0.5",
+      "file_name": "downloads/腕上生花-小米手环11-1.0.5-xmb11nfc.mwz",
+      "versionCode": 65541,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
+        },
         {
           "version": "1.0.3",
           "content": "优化笔迹暂存，减少存储占用。\n改进异常时的自动重试与笔迹校验，改善暂存异常后的绘画和橡皮擦体验。"
@@ -103,10 +119,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.3",
-      "file_name": "downloads/腕上生花-小米手环9Pro-1.0.3.bin",
-      "versionCode": 65539,
+      "version": "1.0.5",
+      "file_name": "downloads/腕上生花-小米手环9Pro-1.0.5.mwz",
+      "versionCode": 65541,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
+        },
         {
           "version": "1.0.3",
           "content": "优化笔迹暂存，减少存储占用。\n改进异常时的自动重试与笔迹校验，改善暂存异常后的绘画和橡皮擦体验。"
@@ -118,10 +138,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.3",
-      "file_name": "downloads/腕上生花-小米手环10Pro-1.0.3.bin",
-      "versionCode": 65539,
+      "version": "1.0.5",
+      "file_name": "downloads/腕上生花-小米手环10Pro-1.0.5.mwz",
+      "versionCode": 65541,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
+        },
         {
           "version": "1.0.3",
           "content": "优化笔迹暂存，减少存储占用。\n改进异常时的自动重试与笔迹校验，改善暂存异常后的绘画和橡皮擦体验。"
