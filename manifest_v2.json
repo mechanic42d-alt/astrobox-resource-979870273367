@@ -27,10 +27,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上生花-小米手环10-1.0.5.mwz",
-      "versionCode": 65541,
+      "version": "1.0.6",
+      "file_name": "downloads/腕上生花-小米手环10-1.0.6.mwz",
+      "versionCode": 65542,
       "updatelogs": [
+        {
+          "version": "1.0.6",
+          "content": "优化连续划线和转弯时的笔迹处理，改善选色和调节粗细时的触摸响应。保留原画板布局与 800 点上限。"
+        },
         {
           "version": "1.0.5",
           "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
@@ -50,10 +54,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上生花-小米手环10-1.0.5-xmb10nfc.mwz",
-      "versionCode": 65541,
+      "version": "1.0.6",
+      "file_name": "downloads/腕上生花-小米手环10-1.0.6-xmb10nfc.mwz",
+      "versionCode": 65542,
       "updatelogs": [
+        {
+          "version": "1.0.6",
+          "content": "优化连续划线和转弯时的笔迹处理，改善选色和调节粗细时的触摸响应。保留原画板布局与 800 点上限。"
+        },
         {
           "version": "1.0.5",
           "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
@@ -73,10 +81,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上生花-小米手环11-1.0.5.mwz",
-      "versionCode": 65541,
+      "version": "1.0.6",
+      "file_name": "downloads/腕上生花-小米手环11-1.0.6.mwz",
+      "versionCode": 65542,
       "updatelogs": [
+        {
+          "version": "1.0.6",
+          "content": "优化连续划线和转弯时的笔迹处理，改善选色和调节粗细时的触摸响应。保留原画板布局与 800 点上限。"
+        },
         {
           "version": "1.0.5",
           "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
@@ -96,10 +108,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上生花-小米手环11-1.0.5-xmb11nfc.mwz",
-      "versionCode": 65541,
+      "version": "1.0.6",
+      "file_name": "downloads/腕上生花-小米手环11-1.0.6-xmb11nfc.mwz",
+      "versionCode": 65542,
       "updatelogs": [
+        {
+          "version": "1.0.6",
+          "content": "优化连续划线和转弯时的笔迹处理，改善选色和调节粗细时的触摸响应。保留原画板布局与 800 点上限。"
+        },
         {
           "version": "1.0.5",
           "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
@@ -119,10 +135,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上生花-小米手环9Pro-1.0.5.mwz",
-      "versionCode": 65541,
+      "version": "1.0.6",
+      "file_name": "downloads/腕上生花-小米手环9Pro-1.0.6.mwz",
+      "versionCode": 65542,
       "updatelogs": [
+        {
+          "version": "1.0.6",
+          "content": "优化连续划线和转弯时的笔迹处理，改善选色和调节粗细时的触摸响应。保留原画板布局与 800 点上限。"
+        },
         {
           "version": "1.0.5",
           "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
@@ -138,10 +158,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.5",
-      "file_name": "downloads/腕上生花-小米手环10Pro-1.0.5.mwz",
-      "versionCode": 65541,
+      "version": "1.0.6",
+      "file_name": "downloads/腕上生花-小米手环10Pro-1.0.6.mwz",
+      "versionCode": 65542,
       "updatelogs": [
+        {
+          "version": "1.0.6",
+          "content": "优化连续划线和转弯时的笔迹处理，改善选色和调节粗细时的触摸响应。保留原画板布局与 800 点上限。"
+        },
         {
           "version": "1.0.5",
           "content": "优化快速书写时的跟手感，减少抬手后等待笔迹补齐的时间。\n改善打开画具或熄屏后笔迹不完整的问题，优化画作和手写数字的恢复。"
@@ -153,6 +177,28 @@
         {
           "version": "1.0.2",
           "content": "退出画板后保留选定的背景色。\n深色背景下，时间自动切换为浅色。\n适配 Pro 宽屏画板、画具菜单与引导。\n修复提示误触和手写框圆角外落笔。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.6",
+      "file_name": "downloads/腕上生花-小米手环9-1.0.6.mwz",
+      "versionCode": 65542,
+      "updatelogs": [
+        {
+          "version": "1.0.6",
+          "content": "优化连续划线和转弯时的笔迹处理，改善选色和调节粗细时的触摸响应。保留原画板布局与 800 点上限。"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.6",
+      "file_name": "downloads/腕上生花-REDMI Watch 6-1.0.6.mwz",
+      "versionCode": 65542,
+      "updatelogs": [
+        {
+          "version": "1.0.6",
+          "content": "优化连续划线和转弯时的笔迹处理，改善选色和调节粗细时的触摸响应。保留原画板布局与 800 点上限。"
         }
       ]
     }
